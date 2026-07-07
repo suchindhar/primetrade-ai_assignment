@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "binance-futures-trading-bot"
+version = "1.0.0"
+description = "Simplified Trading Bot for Binance Futures Testnet"
+requires-python = ">=3.10"
+dependencies = [
+    "python-binance==1.0.27",
+    "requests==2.32.3",
+    "typer>=0.15.0",
+    "rich==13.9.4",
+    "pydantic==2.10.4",
+    "python-dotenv==1.0.1",
+]
+
+[project.scripts]
+trade = "cli:app"
